@@ -104,7 +104,7 @@ string ConvertRecordToLine(stClient Client, string delim = "#//#")
 	string SdataClient = "";
 	SdataClient += Client.AccuontNum + delim;
 	SdataClient += Client.PinCode + delim;
-	SdataClient += Client.Name = delim;
+	SdataClient += Client.Name + delim;
 	SdataClient += Client.Phone + delim;
 	SdataClient += to_string(Client.AccountBalance);
 	return SdataClient;
